@@ -1,0 +1,101 @@
+<style>
+ /* Responsive */
+  @media (max-width: 600px) {
+    .row {
+      flex-direction: column;
+    }
+
+    .radio-group {
+      flex-direction: column;
+    }
+  }
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #dff3ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+  }
+
+  .container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+  }
+
+  label {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+
+  textarea {
+    resize: none;
+  }
+
+  .row {
+    display: flex;
+    gap: 10px;
+  }
+
+  .row > div {
+    flex: 1;
+  }
+
+  .radio-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .radio-box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    flex: 1;
+    cursor: pointer;
+  }
+  .span{  align-content: center;
+    
+  }
+
+  .checkbox {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #0f6b55;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #0c5a48;
+  }
+
+</style>
